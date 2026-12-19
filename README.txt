@@ -1,11 +1,7 @@
-THE LONG CRAFT V1.0
+THE LONG CRAFT V1.1
 
-Files: index.html, app.js, curriculum.json, manifest.webmanifest, icon.svg, sw.js.
+UPDATE: Export a JSON backup from V1.0 first. Replace the files in your existing GitHub Pages repository (same repository and URL). Do not delete site data or uninstall the app. V1.1 reads the same localStorage key longcraft-v1 and supports V1.0 JSON backup imports. Reopen after GitHub deployment and refresh once if needed. Restore your JSON if existing data is missing.
 
-For a quick desktop preview, run a local HTTP server from this folder, e.g. python3 -m http.server 8000 and visit http://localhost:8000.
+New: Weekly tab imports original calendar page ranges from three uploaded calendar text files; per-book editable reading target and chapter/selection notes; preserved original workbook targets; revised pacing and history. Calendar ranges are planning ranges and do not identify exact chapter selections or edition page numbers.
 
-For Android installation, upload these files to a free HTTPS static host (e.g. GitHub Pages), visit the site in Chrome, then choose Add to Home screen / Install app. Opening index.html as a file will not enable offline installation.
-
-All 40 quarters, books, assignments, Scripture and memory work are imported from the original workbook. The app is initially focused on Quarter 1. Pages use edition-specific counts when available, otherwise workbook estimates. Original workbook is not modified.
-
-Data is local to the browser; use Backup regularly. Claude is external and not integrated. No account, API, or paid hosting is required.
+Offline after loading on HTTPS. Personal progress is local browser data, not synced between devices. Back up regularly. Claude remains separate.
