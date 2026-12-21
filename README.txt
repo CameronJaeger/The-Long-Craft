@@ -1,7 +1,4 @@
-THE LONG CRAFT V1.3
-
-New custom app icon and welcome screen. The welcome screen opens your existing dashboard. Data storage remains under the same key longcraft-v1; previous reading progress and JSON backups remain compatible.
-
-Update: first export a fresh JSON backup. Upload and replace all files in the SAME GitHub Pages repository, including the new PNG/JPG files. Do not delete site data or uninstall. Refresh once after deployment. For an updated home-screen icon, Android may require removing only the home-screen shortcut and adding it again; preserve site data.
-
+The Long Craft V1.3.1
+Updated app icon: gold open book, ascending path and star on opaque olive background. Welcome screen and all app features unchanged.
+Before updating, export your JSON backup. Upload all files to the same GitHub Pages repository and refresh. Do not clear site data. Android may require removing the home screen shortcut and adding it again to update the icon.
 Visual in this file was generated with Microsoft Copilot.
