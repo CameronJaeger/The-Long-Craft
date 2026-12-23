@@ -1,9 +1,9 @@
-The Long Craft V1.4
+The Long Craft V1.5 - Complete Reading Edition
 
-BACK UP your current app JSON before updating. Replace all repository files in the same GitHub Pages repository; keep the same URL. Do not clear site data.
+UPDATE PATCH: Upload these files to the SAME GitHub Pages repository, replacing existing files. Do not delete curriculum.json, manifest.webmanifest, icon.svg or any other existing files. This ZIP intentionally does not include the existing curriculum and manifest.
 
-New Selections tab: Quarter 1 required chapters, edition details, completion checkboxes, editable whole-book totals and progress. Study and Weekly remain as before. Existing progress is preserved under localStorage key longcraft-v1; new selection fields are included in JSON backups.
+Before updating: download a JSON backup and keep a second copy. Do not uninstall or clear browser data.
 
-Important: existing Study pages and new whole-book pages are independent measures. Do not sum them. Existing progress is not automatically migrated to whole-book progress because the older records cannot distinguish selected vs entire-book pages. Set whole-book progress from your actual reading position.
+V1.5 removes the Selections tab, keeps one Study page field per book, and preserves legacy V1.4 selection and full-book fields in backup data without summing them. The app cannot infer full-book totals from former partial targets: enter the actual edition page count in Study for each book. Original weekly calendar ranges are historical. Optional entries are still optional; where a book is split into multiple entries in the original curriculum, those records are not automatically merged to avoid losing progress.
 
-The Hurley edition and page boundaries remain provisional. Full-book totals are bibliographic approximations, editable to your edition.
+The existing GitHub-hosted curriculum.json, icon.svg and manifest.webmanifest are required to remain in place.
