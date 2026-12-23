@@ -1,0 +1,34 @@
+{
+  "0": {
+    "isbn": "",
+    "edition": "8th edition (ISBN unverified)",
+    "scope": "Arguments, deduction and induction, validity and soundness, informal fallacies, categorical propositions and syllogisms.",
+    "status": "Provisional: verify chapter boundaries against your copy.",
+    "required": 250,
+    "full": null
+  },
+  "2": {
+    "isbn": "9780374533557",
+    "edition": "2013 first paperback",
+    "scope": "Chapters 1–4, 7–13, 19–22. Chapter 23 recommended enrichment.",
+    "status": "Chapters identified; selected-page count still needs edition-specific verification.",
+    "required": 200,
+    "full": 499
+  },
+  "4": {
+    "isbn": "9780671212094",
+    "edition": "Revised paperback",
+    "scope": "Parts I–II, Chapters 1–12. Parts III–IV are optional full-book enrichment.",
+    "status": "Selection confirmed; exact assigned page count to be verified.",
+    "required": 220,
+    "full": 426
+  },
+  "7": {
+    "isbn": "9780486469188",
+    "edition": "Dover 2009, J. F. Shaw translation",
+    "scope": "Entire book: Books I–IV.",
+    "status": "Complete-work requirement. Original 150-page estimate retained for comparison.",
+    "required": 192,
+    "full": 192
+  }
+}
